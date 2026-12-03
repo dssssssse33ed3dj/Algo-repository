@@ -16,7 +16,7 @@ def count_cheap_pairs(prices, limit):
     i, j = 0, len(prices) - 1
     count = 0
     while i < j:
-        if prices[i] + prices[j] <= limit:
+        if prices[i] + prices[j] < limit:
             # prices[i] с любой ценой от i + 1 до j тоже дешевле limit:
             # это j - i пар, все они засчитываются сразу
             count += j - i
@@ -31,7 +31,7 @@ def dedup_keep_two(ids):
 
     Изменяет список на месте, возвращает новую длину. Время O(n), память O(1).
     """
-    w = 2
+    w = min(2, len(ids))
     for r in range(2, len(ids)):
         if ids[r] != ids[w - 2]:
             ids[w] = ids[r]
@@ -46,7 +46,7 @@ def is_mirror(chars):
     Время O(n), память O(1).
     """
     i, j = 0, len(chars) - 1
-    while i < j - 1:
+    while i < j:
         if chars[i] != chars[j]:
             return False
         i += 1

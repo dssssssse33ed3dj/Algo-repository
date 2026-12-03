@@ -1,0 +1,52 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.1, pytest-8.3.3, pluggy-1.6.0 -- C:\Python313\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\User51\Documents\GitHub\Algo-repository\materials\modul-08-dva-ukazatelya\lesson_08
+collecting ... collected 3 items
+
+tests_bugs_08.py::test_count_cheap_pairs_boundary FAILED                 [ 33%]
+tests_bugs_08.py::test_dedup_keep_two_boundary FAILED                    [ 66%]
+tests_bugs_08.py::test_is_mirror_boundary FAILED                         [100%]
+
+================================== FAILURES ===================================
+_______________________ test_count_cheap_pairs_boundary _______________________
+
+    def test_count_cheap_pairs_boundary():
+>       assert count_cheap_pairs([1, 2, 3], 3) == 0
+E       assert 1 == 0
+E        +  where 1 = count_cheap_pairs([1, 2, 3], 3)
+
+tests_bugs_08.py:10: AssertionError
+________________________ test_dedup_keep_two_boundary _________________________
+
+    def test_dedup_keep_two_boundary():
+        ids = []
+>       assert dedup_keep_two(ids) == 0
+E       assert 2 == 0
+E        +  where 2 = dedup_keep_two([])
+
+tests_bugs_08.py:15: AssertionError
+___________________________ test_is_mirror_boundary ___________________________
+
+    def test_is_mirror_boundary():
+>       assert is_mirror(["a", "b"]) is False
+E       AssertionError: assert True is False
+E        +  where True = is_mirror(['a', 'b'])
+
+tests_bugs_08.py:20: AssertionError
+=========================== short test summary info ===========================
+FAILED tests_bugs_08.py::test_count_cheap_pairs_boundary - assert 1 == 0
+FAILED tests_bugs_08.py::test_dedup_keep_two_boundary - assert 2 == 0
+FAILED tests_bugs_08.py::test_is_mirror_boundary - AssertionError: assert Tru...
+============================== 3 failed in 0.05s ==============================
+============================= test session starts =============================
+platform win32 -- Python 3.13.1, pytest-8.3.3, pluggy-1.6.0 -- C:\Python313\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\User51\Documents\GitHub\Algo-repository\materials\modul-08-dva-ukazatelya\lesson_08
+collecting ... collected 3 items
+
+tests_bugs_08.py::test_count_cheap_pairs_boundary PASSED                 [ 33%]
+tests_bugs_08.py::test_dedup_keep_two_boundary PASSED                    [ 66%]
+tests_bugs_08.py::test_is_mirror_boundary PASSED                         [100%]
+
+============================== 3 passed in 0.01s ==============================

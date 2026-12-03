@@ -1,0 +1,9 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.1, pytest-8.3.3, pluggy-1.6.0 -- C:\Python313\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\User51\Documents\GitHub\Algo-repository
+collecting ... ERROR: file or directory not found: tests_bugs_08.py
+
+collected 0 items
+
+============================ no tests ran in 0.00s ============================

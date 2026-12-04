@@ -7,14 +7,12 @@ from bugs_08 import count_cheap_pairs, dedup_keep_two, is_mirror
 
 
 def test_count_cheap_pairs_boundary():
-    assert count_cheap_pairs([1, 2, 3], 3) == 0
+    raise NotImplementedError("впишите вход, на котором функция ошибается")
 
 
 def test_dedup_keep_two_boundary():
-    ids = []
-    assert dedup_keep_two(ids) == 0
-    assert ids == []
+    raise NotImplementedError("впишите вход, на котором функция ошибается")
 
 
 def test_is_mirror_boundary():
-    assert is_mirror(["a", "b"]) is False
+    raise NotImplementedError("впишите вход, на котором функция ошибается")

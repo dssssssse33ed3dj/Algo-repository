@@ -1,7 +1,8 @@
 """Публичные тесты занятия 8. Запуск: python -m pytest tests.py -v"""
 
 import pytest
-from solution import compress, dedup_sorted, move_zeros, pair_sum, pair_sum_brute, sorted_squares
+
+from solution import compress, dedup_sorted, move_zeros, pair_sum, pair_sum_brute
 
 PAIR_FUNCS = [pair_sum_brute, pair_sum]
 
@@ -187,26 +188,3 @@ def test_zeros_returns_none_and_keeps_object():
     same = nums
     assert move_zeros(nums) is None
     assert same is nums and nums == [1, 0]
-
-
-# ---------- Задача 3*. Квадраты отсортированного списка ----------
-def test_squares_empty():
-    assert sorted_squares([]) == []
-
-def test_squares_single_negative():
-    assert sorted_squares([-3]) == [9]
-
-def test_squares_single_positive():
-    assert sorted_squares([5]) == [25]
-
-def test_squares_all_negative():
-    assert sorted_squares([-5, -4, -3, -2, -1]) == [1, 4, 9, 16, 25]
-
-def test_squares_all_positive():
-    assert sorted_squares([1, 2, 3, 4, 5]) == [1, 4, 9, 16, 25]
-
-def test_squares_example_from_task():
-    assert sorted_squares([-7, -3, 0, 2, 9]) == [0, 4, 9, 49, 81]
-
-def test_squares_duplicates_and_zero():
-    assert sorted_squares([-2, -2, 0, 2, 2]) == [0, 4, 4, 4, 4]
